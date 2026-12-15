@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Denzel</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+          integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="styles/style.css">
+    <!--Link Font-->
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ============================= -->
+    <!-- HEADER / NAVIGATIE -->
+    <!-- ============================= -->
+    <header>
+        <nav class="navbar navbar-expand-md sticky-top bg-body-tertiary">
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">Portfolio</a>
+
+                <!-- Hamburger (mobiel) -->
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#hoofdMenu"
+                        aria-controls="hoofdMenu"
+                        aria-expanded="false"
+                        aria-label="Navigatiemenu openen of sluiten">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigatie links -->
+                <div class="collapse navbar-collapse" id="hoofdMenu">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/projecten.html">Projecten</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/over-mij.html">Over mij</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============================= -->
+    <!-- MAIN CONTENT -->
+    <!-- ============================= -->
+    <main class="container py-4">
+
+        <!-- Wie ben ik tekst -->
+        <section class="row align-items-center g-4">
+            <div class="col-12 col-md-8">
+                <div class="card p-4 intro-vak">
+                    <h1>Wie ben ik?</h1>
+                    <p>
+                        Hoi, mijn naam is Denzel. Ik zit op het Koning Willem I College in Den Bosch
+                        en volg de opleiding Software Developer. Ik zit momenteel in het eerste jaar.
+                        In mijn vrije tijd maak ik computerspellen met Unreal Engine.
+                    </p>
+                    <div>
+                        <a href="pages/over-mij.html" class="btn btn-primary knop-klein">Meer informatie</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <img src="images/denzel.jpg" class="img-fluid rounded" alt="Foto">
+            </div>
+        </section>
+
+        <!-- Projecten -->
+        <section class="row py-3 g-3 align-items-stretch">
+            <div class="col-12">
+                <h1>Projecten</h1>
+            </div>
+
+            <div class="col-12 col-md-6 d-flex">
+                <div class="project-kaart w-100 h-100">
+                    <h5>The Dream Savers</h5>
+                    <p>Info over het spel</p>
+                    <a href="pages/projecten.html" class="btn btn-primary knop-klein">Meer informatie</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 d-flex">
+                <div class="project-kaart w-100 h-100">
+                    <h5>The Dream Savers</h5>
+                    <p>Info over het spel</p>
+                    <a href="pages/projecten.html" class="btn btn-primary knop-klein">Meer informatie</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================= -->
+    <!-- FOOTER -->
+    <!-- ============================= -->
+    <footer>
+        <div class="container">
+            <div class="row py-4">
+
+                <!-- Kolom 1: Navigatie -->
+                <div class="col-12 col-md-4 footer-links">
+                    <h2>Navigatie</h2>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/projecten.html">Projecten</a></li>
+                        <li><a href="pages/over-mij.html">Over mij</a></li>
+                        <li><a href="pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 2: Contact -->
+                <div class="col-12 col-md-4 footer-midden">
+                    <h2>Contact</h2>
+                    <p>
+                        Koning Willem I College<br>
+                        Den Bosch<br>
+                        <a href="mailto:denzel.vanderpasch@edu-kw1c.nl">denzel.vanderpasch@edu-kw1c.nl</a>
+                    </p>
+                </div>
+
+                <!-- Kolom 3: Copyright -->
+                <div class="col-12 col-md-4 footer-rechts">
+                    <h2>Copyright</h2>
+                    <p>&copy; 2026 Denzel. Alle rechten voorbehouden.</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+            crossorigin="anonymous"></script>
+
+</body>
+</html>
