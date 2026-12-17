@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <!-- link naar bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <!-- link naar eigen css (komt na bootstrap, zodat jouw regels voorrang krijgen) -->
+    <link rel="stylesheet" href="../styles/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-md sticky-top bg-body-tertiary">
+            <div class="container">
+                <a class="navbar-brand" href="../index.html">Portfolio</a>
+
+                <!-- hamburger knopje -->
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#hoofdMenu"
+                    aria-controls="hoofdMenu"
+                    aria-expanded="false"
+                    aria-label="Navigatiemenu openen of sluiten">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="hoofdMenu">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="../index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="projecten.html">Projecten</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="over-mij.html">Over mij</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="detail.html">Detail</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+  <main class="container py-4">
+    <div class="row align-items-center g-4">
+
+        <!-- Linker kolom: kop + introductietekst in een vak -->
+        <div class="col-12 col-md-8">
+            <div class="card p-4 intro-vak">
+                <h1>Hoi ik ben Denzel</h1>
+                <p>Hier moet dadelijk tekst komen te staan die een beetje over mij zelf vertelt en over de projecten die ik maak.</p>
+                <div>
+                  <a href="/pages/over-mij.html" class="btn btn-primary knop-klein">Meer informatie</a>
+                </div>
+            </div>
+        </div>
+
+          <!-- Rechter kolom: foto -->
+          <div class="col-12 col-md-4">
+              <img src="images/denzel.jpg" class="img-fluid rounded" alt="Foto van Denzel">
+          </div>
+
+      </div>
+
+      <div class="row py-4">
+          <div class="col-12">
+              <h1>Projecten</h1>
+          </div>
+      </div>
+  </main>
+
+    <footer>
+        <div class="row py-4">
+            <div class="col-2 footer-links">
+                <h2>Openingstijden</h2>
+            </div>
+            <div class="col-8 footer-midden">
+                <h2>Footer</h2>
+            </div>
+            <div class="col-2 footer-rechts">
+                <h2>Copyrights</h2>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
